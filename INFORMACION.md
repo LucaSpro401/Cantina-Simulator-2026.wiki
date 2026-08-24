@@ -356,7 +356,7 @@ División de Tareas:
 
 **Theo Gonzalez:** Responsable del diseño y programación de la interfaz gráfica, la pantalla principal de la cantina, el HUD, la integración del arte visual, el sistema de guardado/carga de partidas y la redacción de la documentación técnica. 
 
-**Luca Sprovieri:** Responsable de la lógica de negocio subyacente, incluyendo el comportamiento de los clientes, la gestión de productos, el stock, el motor de la economía, el diseño de la base de datos en MariaDB y su conectividad mediante JDBC. 
+**Luca Sprovieri:** Responsable de la lógica de negocio subyacente, incluyendo el comportamiento de los clientes, la gestión de productos, el stock, el motor de la economía, el diseño de la base de datos en SQLite y su conectividad mediante JDBC. 
 
 ## **4. Aportes** 
 
